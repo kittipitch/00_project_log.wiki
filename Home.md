@@ -10,6 +10,10 @@ Welcome to the 00_project_log wiki!
     
   * There is no known corpus specifically for weather forecast/report that can be used. 
     * [List of English Copora](https://en.wikipedia.org/wiki/List_of_text_corpora#English_language)
+    * However there are old newspaper archives which can be searched through
+      * [findmypast.co.uk](http://search.findmypast.co.uk/search/british-newspapers?keywords=temperature&date=1950-01-01&date_offsetdate=1999-12-31)
+      * [britishnewspaperarchive.co.uk](http://www.britishnewspaperarchive.co.uk/search/results/1950-01-01/1999-12-31?basicsearch=temperature&somesearch=temperature)
+      * [newspaperarchive.com](https://newspaperarchive.com/tags/weather-forecast?&ndt=by&py=2010&pey=2019)
   * Weather forecast comes in many format but most are semi structured
     * Example of Semi-structured: [Excite Weather](http://weatherbug.excite.com/World/Excite/WorldObservations.aspx?zcode=z4639&)
     * Example of Tables: 
