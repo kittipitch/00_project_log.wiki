@@ -19,4 +19,5 @@ Welcome to the 00_project_log wiki!
     * University of Sheffield's [ANNIE](https://gate.ac.uk/sale/tao/splitch6.html#chap:annie)
     * Stanford's [OpenIE](http://nlp.stanford.edu/software/openie.html)
     * University of Pittsburgh's [TIES](https://ties.dbmi.pitt.edu/)
+    * IBM's [AlchemyLanguage](https://www.ibm.com/watson/developercloud/alchemy-language.html)
   
