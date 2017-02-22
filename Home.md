@@ -16,7 +16,7 @@ Welcome to the 00_project_log wiki!
       * [AccuWeather](http://www.accuweather.com/en/gb/old-aberdeen/ab24-3/february-weather/710762)
       * [Weather Underground](https://www.wunderground.com/history/airport/EGPD/2017/2/21/MonthlyCalendar.html?req_city=Old%20Aberdeen&req_statename=United%20Kingdom&reqdb.zip=00000&reqdb.magic=20&reqdb.wmo=03091#calendar)
   * There are IE system that are available but will need some adjustment to recognize weather data
-    * [ANNIE](https://gate.ac.uk/sale/tao/splitch6.html#chap:annie)
-    * [Stanford OpenIE](http://nlp.stanford.edu/software/openie.html)
-    * [TIES](https://ties.dbmi.pitt.edu/)
+    * University of Sheffield's [ANNIE](https://gate.ac.uk/sale/tao/splitch6.html#chap:annie)
+    * Stanford's [OpenIE](http://nlp.stanford.edu/software/openie.html)
+    * University of Pittsburgh's [TIES](https://ties.dbmi.pitt.edu/)
   
