@@ -18,4 +18,5 @@ Welcome to the 00_project_log wiki!
   * There are IE system that are available but will need some adjustment to recognize weather data
     * [ANNIE](https://gate.ac.uk/sale/tao/splitch6.html#chap:annie)
     * [Stanford OpenIE](http://nlp.stanford.edu/software/openie.html)
+    * [TIES](https://ties.dbmi.pitt.edu/)
   
