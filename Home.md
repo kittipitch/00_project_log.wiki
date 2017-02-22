@@ -2,6 +2,7 @@ Welcome to the 00_project_log wiki!
 
 * Notes on Weather report Information Extraction
   * Papers
+    * [Techniques](https://opus4.kobv.de/opus4-fau/frontdoor/deliver/index/docId/54/file/chapter03.pdf)
     * There are project Webfoot & Crystal in 1997 that did this from [US National Weather Service](http://forecast.weather.gov/MapClick.php?lat=40.4406171870005&lon=-79.99588789699965#.WKz7ziGLSCg). No implementation detail provided but the author wrote a newer paper [Learning Information Extraction Rules for Semi-Structured and Free Text](http://homes.cs.washington.edu/~soderlan/soderland_ml99.pdf) with a system called [WHISK](http://www.cis.uni-muenchen.de/~yeong/Kurse/ws0809/WebDataMining/whisk.pdf)
     * [An Information Extraction Approach to English-Vietnamese Weather Bulletins Machine Translation](http://ieeexplore.ieee.org/document/5175986/?reload=true) - built their own regex and expanded it
     * [Information Extraction on Weather Forecasts with Semantic Technologies](http://link.springer.com/chapter/10.1007/978-3-319-41754-7_12) uses their own system called AEMIX
