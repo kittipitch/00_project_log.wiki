@@ -15,7 +15,7 @@ Welcome to the 00_project_log wiki!
       * [britishnewspaperarchive.co.uk](http://www.britishnewspaperarchive.co.uk/search/results/1950-01-01/1999-12-31?basicsearch=temperature&somesearch=temperature)
       * [newspaperarchive.com](https://newspaperarchive.com/tags/weather-forecast?&ndt=by&py=2010&pey=2019)
       * And more list from [wikipedia](https://en.wikipedia.org/wiki/Wikipedia:List_of_online_newspaper_archives)
-  * Weather forecast comes in many format but most are semi structured
+  * Weather forecast comes in many formats but most are semi-structured
     * Example of Semi-structured: [Excite Weather](http://weatherbug.excite.com/World/Excite/WorldObservations.aspx?zcode=z4639&)
     * Example of Tables: 
       * [AccuWeather](http://www.accuweather.com/en/gb/old-aberdeen/ab24-3/february-weather/710762)
