@@ -1,4 +1,4 @@
-Welcome to the 00_project_log wiki!
+Kitt's project log!
 
 * Notes on Weather report Information Extraction
   * Papers
