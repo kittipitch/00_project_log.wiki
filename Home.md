@@ -1,6 +1,6 @@
 Kitt's project log!
 
-* Notes on Weather report Information Extraction
+* [[Notes on Weather report Information Extraction]]
   * Papers
     * [Information Extraction:Techniques, Advances and Challenges](https://pdfs.semanticscholar.org/deb1/5c87789d54fb46c7ee93ee9950df7c1a2ab9.pdf)
     * There are project Webfoot & Crystal in 1997 that did this from [US National Weather Service](http://forecast.weather.gov/MapClick.php?lat=40.4406171870005&lon=-79.99588789699965#.WKz7ziGLSCg). No implementation detail provided but the author wrote a newer paper [Learning Information Extraction Rules for Semi-Structured and Free Text](http://homes.cs.washington.edu/~soderlan/soderland_ml99.pdf) with a system called [WHISK](http://www.cis.uni-muenchen.de/~yeong/Kurse/ws0809/WebDataMining/whisk.pdf)
